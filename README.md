@@ -17,3 +17,7 @@ Version Control Systems using Git and GitHub.
 
 The project uses Git for version control and GitHub
 for remote collaboration.
+
+## Collaboration Update
+
+This change was made to demonstrate collaboration using a fork and pull request.
